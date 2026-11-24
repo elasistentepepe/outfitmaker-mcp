@@ -1,6 +1,7 @@
 # OutfitMaker MCP Server
 
 [![Verified on Appside](https://mcp.appside.build/mcp-servers/outfitmaker/badge.svg)](https://mcp.appside.build/mcp-servers/outfitmaker/)
+[![elasistentepepe/outfitmaker-mcp MCP server](https://glama.ai/mcp/servers/elasistentepepe/outfitmaker-mcp/badges/score.svg)](https://glama.ai/mcp/servers/elasistentepepe/outfitmaker-mcp)
 
 Ask your AI assistant what to wear. OutfitMaker speaks [MCP](https://modelcontextprotocol.io), so Claude, ChatGPT, Cursor and every compatible client can get weather-aware outfit advice with one URL.
 
