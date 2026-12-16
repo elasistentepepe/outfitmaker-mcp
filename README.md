@@ -11,7 +11,7 @@ Ask your AI assistant what to wear. OutfitMaker speaks [MCP](https://modelcontex
 https://outfitmaker.ai/mcp
 ```
 
-Transport: Streamable HTTP. No API key, no account, free.
+Transport: Streamable HTTP. No API key and no account needed to use these tools.
 
 ## Connect in 10 seconds
 
@@ -43,7 +43,7 @@ Example, asked in Claude on a September evening:
 
 ## The tools are generic. Your closet isn't.
 
-These formulas are what a good stylist would tell a stranger. The real product is [OutfitMaker](https://outfitmaker.ai): photograph your wardrobe once, get daily outfit suggestions from clothes you actually own, weather-aware, previewed on a model. Free to start.
+These formulas are what a good stylist would tell a stranger. The real product is [OutfitMaker](https://outfitmaker.ai): photograph your wardrobe once, get outfit suggestions from clothes you actually own, weather-aware, and see a look on a model with a preview pack. You can start without paying: 12 pieces and 3 suggestions a day. OutfitMaker is a web app, with no iOS or Android app.
 
 Full setup guide: [outfitmaker.ai/mcp](https://outfitmaker.ai/mcp)
 
